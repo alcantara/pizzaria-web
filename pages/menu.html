@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cardápio — Massa 48</title>
+    <link rel="stylesheet" href="../css/estilo.css" />
+</head>
+<body>
+    <header>
+        <div class="nav-wrap">
+            <a href="../index.html" class="logo" aria-label="Massa 48">
+                <span class="logo-mark" aria-hidden="true">M</span>
+                <span class="logo-text">Massa 48</span>
+            </a>
+
+            <nav id="navBar">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="menu.html" class="ativo">Cardápio</a></li>
+                    <li><a href="galeria.html">Galeria</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="categorias">
+            <h1 class="section-title">Cardápio</h1>
+            <p class="intro">Confira algumas opções de entradas e pizzas da Massa 48.</p>
+            <div class="filtros-menu" aria-label="Filtrar itens do cardápio">
+                <button type="button" class="filtro ativo" data-categoria="Todas">Todas</button>
+                <button type="button" class="filtro" data-categoria="Entradas">Entradas</button>
+                <button type="button" class="filtro" data-categoria="Pizzas">Pizzas</button>
+            </div>
+            <section id="resumo-pedido" aria-live="polite" aria-label="Resumo do pedido">
+                <h2>Seu pedido</h2>
+                <p>Itens adicionados: <strong id="contador-pedido">0</strong></p>
+                <p id="pedido-vazio">Seu pedido ainda está vazio.</p>
+                <ul id="lista-pedido"></ul>
+                <p>Total: <strong id="total-pedido">R$ 0,00</strong></p>
+                <div class="acoes-pedido">
+                    <button type="button" class="btn" id="confirmar-pedido" disabled>Conferir pedido</button>
+                    <button type="button" class="btn btn-secondary" id="limpar-pedido" disabled>Limpar pedido</button>
+                </div>
+                <p id="mensagem-pedido" role="status"></p>
+            </section>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <span class="category">Entradas</span>
+                    <img src="../img/images.jpg" alt="P&#227;o de alho" width="240" height="160" />
+                    <h2>Pão de alho</h2>
+                    <p>Pão artesanal com alho e ervas.</p>
+                    <span class="price">R$ 14,90</span>
+                    <button type="button" class="btn adicionar">Adicionar ao pedido</button>
+                </div>
+                <div class="menu-item">
+                    <span class="category">Entradas</span>
+                    <img src="../img/bruschetta.jpg" alt="Bruschetta" width="240" height="160" />
+                    <h2>Bruschetta</h2>
+                    <p>Pão italiano com tomate, manjericão e queijo.</p>
+                    <span class="price">R$ 18,50</span>
+                    <button type="button" class="btn adicionar">Adicionar ao pedido</button>
+                </div>
+                <div class="menu-item">
+                    <span class="category">Pizzas</span>
+                    <img src="../img/pizza-presunto-mucarela.jpg" alt="Pizza de presunto com muçarela" width="240" height="160" />
+                    <h2>Presunto com Mu&ccedil;arela</h2>
+                    <p>Molho de tomate, presunto, muçarela e orégano.</p>
+                    <span class="price">R$ 39,90</span>
+                    <button type="button" class="btn adicionar">Adicionar ao pedido</button>
+                </div>
+                <div class="menu-item destaque">
+                    <span class="category">Pizzas</span>
+                    <img src="../img/pizza-margherita.jpg" alt="Pizza Margherita class&#225;ssica" width="240" height="160" />
+                    <h2>Margherita Clássica</h2>
+                    <p>Molho de tomate, mussarela fresca, manjericão e azeite extra.</p>
+                    <span class="price">R$ 32,90</span>
+                    <button type="button" class="btn adicionar">Adicionar ao pedido</button>
+                </div>
+                <div class="menu-item">
+                    <span class="category">Pizzas</span>
+                    <img src="../img/pizza-pepperoni.jpg" alt="Pizza de pepperoni" width="240" height="160" />
+                    <h2>Pepperoni Picante</h2>
+                    <p>Molho de tomate, mussarela e fatias de pepperoni.</p>
+                    <span class="price">R$ 38,50</span>
+                    <button type="button" class="btn adicionar">Adicionar ao pedido</button>
+                </div>
+                <div class="menu-item">
+                    <span class="category">Pizzas</span>
+                    <img src="../img/pizza-quatro-queijos.jpg" alt="Pizza quatro queijos" width="240" height="160" />
+                    <h2>Quatro Queijos</h2>
+                    <p>Mussarela, gorgonzola, parmesão e provolone.</p>
+                    <span class="price">R$ 41,00</span>
+                    <button type="button" class="btn adicionar">Adicionar ao pedido</button>
+                </div>
+                <div class="menu-item">
+                    <span class="category">Pizzas</span>
+                    <img src="../img/pizza-vegetariana.jpg" alt="Pizza vegetariana" width="240" height="160" />
+                    <h2>Vegetariana</h2>
+                    <p>Molho de tomate, mussarela, pimentão, cebola, tomate e azeitona.</p>
+                    <span class="price">R$ 39,90</span>
+                    <button type="button" class="btn adicionar">Adicionar ao pedido</button>
+                </div>
+                <div class="menu-item">
+                    <span class="category">Pizzas</span>
+                    <img src="../img/pizza-frango-catupiry.jpg" alt="Pizza de frango com catupiry" width="240" height="160" />
+                    <h2>Frango com Catupiry</h2>
+                    <p>Molho de tomate, frango desfiado e catupiry.</p>
+                    <span class="price">R$ 43,50</span>
+                    <button type="button" class="btn adicionar">Adicionar ao pedido</button>
+                </div>
+                <div class="menu-item">
+                    <span class="category">Pizzas</span>
+                    <img src="../img/doce.jpg" alt="Pizza de doce de leite" width="240" height="160" />
+                    <h2>Doce de Leite</h2>
+                    <p>Mussarela, doce de leite, canela e nozes.</p>
+                    <span class="price">R$ 36,00</span>
+                    <button type="button" class="btn adicionar">Adicionar ao pedido</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="destaques">
+            <div class="destaque-item">
+                <h2>Destaque do dia</h2>
+                <p>Pergunte ao nosso garçom sobre as pizzas do dia e combinações especiais.</p>
+                <a href="contato.html" class="btn btn-secondary">Reservar mesa</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Massa 48 — Pizzaria. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>

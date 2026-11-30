@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Massa 48 — Pizzaria</title>
+        <link rel="stylesheet" href="css/estilo.css" />
+    </head>
+    <body>
+        <header>
+            <div class="nav-wrap">
+                <a href="index.html" class="logo" aria-label="Massa 48">
+                    <span class="logo-mark" aria-hidden="true">M</span>
+                    <span class="logo-text">Massa 48</span>
+                </a>
+
+                <nav id="navBar">
+                    <ul>
+                        <li><a href="index.html" class="ativo">Home</a></li>
+                        <li><a href="pages/menu.html">Cardápio</a></li>
+                        <li><a href="pages/galeria.html">Galeria</a></li>
+                        <li><a href="pages/sobre.html">Sobre</a></li>
+                        <li><a href="pages/contato.html">Contato</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <section id="hero">
+                <h1>Pizza feita com massa artesanal</h1>
+                <p>
+                    Forno a lenha, ingredientes frescos e o sabor tradicional da
+                    pizzaria Massa 48.
+                </p>
+                <figure>
+                    <img
+                        class="hero-image"
+                        src="img/pizza-margherita.jpg"
+                        alt="Pizza artesanal da Massa 48"
+                        width="600"
+                        height="400"
+                    />
+                    <figcaption>
+                        <strong>Massa 48</strong> — Pizza feita com massa
+                        fermentada por 48 horas.
+                    </figcaption>
+                </figure>
+                <a href="pages/menu.html" class="btn">Ver cardápio</a>
+                <a href="pages/contato.html" class="btn btn-secondary"
+                    >Reservar mesa</a
+                >
+                <p style="margin-top: 14px">
+                    <a
+                        href="https://www.google.com/maps/search/?api=1&amp;query=Rua+das+Pizzas%2C+123%2C+Centro"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="externo"
+                        >Ver localização no mapa</a
+                    >
+                </p>
+            </section>
+
+            <section id="destaques">
+                <h2 class="section-title">Especialidades da casa</h2>
+                <div class="grid-3">
+                    <div class="card">
+                        <img
+                            class="card-image"
+                            src="img/pizza-margherita.jpg"
+                            alt="Pizza Margherita"
+                            width="240"
+                            height="160"
+                        />
+                        <h3>Margherita</h3>
+                        <p>
+                            Molho de tomate, mussarela fresca, manjericão e
+                            azeite.
+                        </p>
+                        <span class="price">R$ 32,90</span>
+                    </div>
+                    <div class="card">
+                        <img
+                            class="card-image"
+                            src="img/pizza-pepperoni.jpg"
+                            alt="Pizza Pepperoni"
+                            width="240"
+                            height="160"
+                        />
+                        <h3>Pepperoni</h3>
+                        <p>Molho de tomate, mussarela e pepperoni grelhado.</p>
+                        <span class="price">R$ 38,50</span>
+                    </div>
+                    <div class="card">
+                        <img
+                            class="card-image"
+                            src="img/pizza-quatro-queijos.jpg"
+                            alt="Pizza Quatro Queijos"
+                            width="240"
+                            height="160"
+                        />
+                        <h3>Quatro Queijos</h3>
+                        <p>Mussarela, gorgonzola, parmesão e provolone.</p>
+                        <span class="price">R$ 41,00</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="funcionamento">
+                <h2 class="section-title">Horário de funcionamento</h2>
+                <div
+                    id="status-funcionamento"
+                    style="text-align: center; margin-bottom: 20px"
+                >
+                    Verificando status...
+                </div>
+                <table class="tabela-horarios">
+                    <caption>
+                        Horários da pizzaria
+                    </caption>
+                    <thead>
+                        <tr>
+                            <th>Dia</th>
+                            <th>Abertura</th>
+                            <th>Encerramento</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Segunda a quinta</td>
+                            <td>18h00</td>
+                            <td>00h00</td>
+                        </tr>
+                        <tr>
+                            <td>Sexta e sábado</td>
+                            <td>18h00</td>
+                            <td>01h00</td>
+                        </tr>
+                        <tr>
+                            <td>Domingo</td>
+                            <td>19h00</td>
+                            <td>23h00</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+
+        <footer>
+            <p>
+                &copy; 2026 Massa 48 — Pizzaria. Todos os direitos reservados.
+            </p>
+        </footer>
+
+        <script src="js/script.js"></script>
+    </body>
+</html>

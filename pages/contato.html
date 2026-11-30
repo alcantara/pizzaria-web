@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contato e Reservas — Massa 48</title>
+    <link rel="stylesheet" href="../css/estilo.css" />
+</head>
+<body>
+    <header>
+        <div class="nav-wrap">
+            <a href="../index.html" class="logo" aria-label="Massa 48">
+                <span class="logo-mark" aria-hidden="true">M</span>
+                <span class="logo-text">Massa 48</span>
+            </a>
+
+            <nav id="navBar">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="menu.html">Cardápio</a></li>
+                    <li><a href="galeria.html">Galeria</a></li>
+                    <li><a href="sobre.html">Sobre</a></li>
+                    <li><a href="contato.html" class="ativo">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="reserva">
+            <h1 class="section-title">Fale com a gente</h1>
+            <p class="intro">Preencha o formulário para pedir uma reserva. Nossa equipe entrará em contato para confirmar.</p>
+
+            <form id="formReserva">
+                <div class="form-group">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="voce@email.com" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(11) 0000-0000" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" placeholder="Conte sobre sua reserva..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="evento">Tipo de evento</label>
+                    <select id="evento" name="evento" required>
+                        <option value="" disabled selected>Selecione...</option>
+                        <option value="casa">Casa</option>
+                        <option value="aniversario">Aniversário</option>
+                        <option value="empresa">Empresa</option>
+                        <option value="amigos">Amigos</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn">Enviar reserva</button>
+            </form>
+
+            <section id="informacoes" style="max-width: 640px; margin: 40px auto 0;">
+                <h2>Informa&ccedil;&otilde;es de contato</h2>
+                <p><strong>Endereço:</strong> Rua das Pizzas, 123 — Centro</p>
+                <p><strong>Telefone:</strong> (11) 4002-8922</p>
+                <p><strong>E-mail:</strong> <a href="mailto:contato@massa48.com.br">contato@massa48.com.br</a></p>
+                <p><strong>Horário:</strong> Segunda a quinta: 18h-00h; sexta e sábado: 18h-01h; domingo: 19h-23h.</p>
+                <p><strong>Entrega:</strong> (11) 97777-8888</p>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Massa 48 — Pizzaria. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="../js/script.js"></script>
+</body>
+</html>
